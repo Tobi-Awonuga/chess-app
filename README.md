@@ -1,16 +1,39 @@
-# React + Vite
+# Chess App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully playable 3D chess game running in the browser, built with React and Three.js.
 
-Currently, two official plugins are available:
+![Chess App](https://github.com/Tobi-Awonuga/chess-app/raw/main/src/assets/hero.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- 3D board and pieces rendered with React Three Fiber
+- All standard chess rules enforced (chess.js)
+- Click to select a piece — legal moves highlight instantly
+- Smooth GSAP animations on every move
+- Orbit the board freely with mouse drag
+- Check, checkmate, and draw detection
+- New Game button to reset at any time
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the ESLint configuration
+- [React](https://react.dev) + [Vite](https://vitejs.dev)
+- [React Three Fiber](https://docs.pmnd.rs/react-three-fiber) + [Three.js](https://threejs.org)
+- [chess.js](https://github.com/jhlywa/chess.js) — move generation and validation
+- [GSAP](https://gsap.com) — piece move animations
+- [@react-three/drei](https://github.com/pmndrs/drei) — orbit controls
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## How to Play
+
+1. Click any white piece to select it
+2. Green dots show where it can move
+3. Click a highlighted square to move
+4. Drag to orbit the board and view from any angle
